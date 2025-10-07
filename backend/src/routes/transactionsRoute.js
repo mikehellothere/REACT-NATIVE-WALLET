@@ -14,7 +14,5 @@ router.delete('/:id', deleteTransaction);
 router.get("/summary/:userId", getSummaryByUserId);
 
 
-
-
 export default router;
 
